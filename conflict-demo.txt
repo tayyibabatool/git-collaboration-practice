@@ -1,1 +1,5 @@
-Main branch version
+Git Merge Conflict Resolution
+
+The main branch and feature branch contained different changes.
+Both versions were reviewed and a final version was selected.
+The conflict has been successfully resolved.
