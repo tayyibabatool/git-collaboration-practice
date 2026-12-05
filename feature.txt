@@ -1,0 +1,19 @@
+# Git and GitHub Collaboration
+
+Git is a distributed version control system used to track changes in source code. GitHub is a cloud-based platform that allows developers to host repositories and collaborate on projects.
+
+## Key Git Concepts
+
+1. **Repository:** A location where project files and their history are stored.
+2. **Branch:** An independent line of development.
+3. **Commit:** A saved snapshot of changes.
+4. **Push:** Uploading local commits to a remote repository.
+5. **Pull:** Downloading and integrating remote changes.
+6. **Pull Request:** A request to review and merge changes into another branch.
+7. **Merge:** Combining changes from different branches.
+
+## Collaboration Workflow
+
+Developers commonly create separate branches to work on new features or bug fixes. Once their work is complete, they push the branch to GitHub and create a Pull Request for review.
+
+This workflow helps teams manage changes, review code, and maintain project stability.
